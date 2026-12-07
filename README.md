@@ -4,7 +4,7 @@ A minimal Chrome theme in a quiet, pale blue palette, by Miguel Euraque.
 
 A pale ice-blue frame, a near-white toolbar and new tab page, and cool gray text. The palette is almost silver-blue, like cold snow water, quiet and very light.
 
-![Minimalist Snow Water Theme Preview](images/preview.png)
+![Minimalist Snow Water Theme Preview](images/preview.jpg)
 
 ![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg?style=flat-square)
 
